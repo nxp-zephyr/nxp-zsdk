@@ -68,7 +68,6 @@ manifest:
           - loramac-node
           - lvgl
           - lz4
-          - mbedtls
           - mipi-sys-t
           - nanopb
           - net-tools
@@ -96,12 +95,24 @@ manifest:
     # NXP based overrides of Zephyr modules and additional
     # added modules
     #
-    # - name: mbedtls
-      # repo-path: zephyr_mbedtls
-      # revision: 322a38cf0fdf6bf2c7faf6fbb7c30a3d5d253a36
-      # path: modules/crypto/mbedtls
-      # groups:
-        # - crypto
+    - name: els_pkc
+      repo-path: els_pkc
+      revision: 05e82d83e3e17f0e12037d3846747cc570c4daf4
+      path: modules/crypto/els_pkc
+      groups:
+        - crypto
+    - name: psa_crypto_driver
+      repo-path: psa_crypto_driver
+      revision: d3e3f370454d2a03c41f6a05a549159fe30cb415
+      path: modules/crypto/psa_crypto_driver
+      groups:
+        - crypto
+    - name: mbedtls
+      repo-path: zephyr_mbedtls
+      revision: 7e7a9b2749860b16aaa649dbe18042dcc5a2f1b9
+      path: modules/crypto/mbedtls
+      groups:
+        - crypto
     # - name: trusted-firmware-m
       # repo-path: zephyr_tf-m
       # revision: 6d2ff1c295651b10ee5a42680934e9fec749dd5d
