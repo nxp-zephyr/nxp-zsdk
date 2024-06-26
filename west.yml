@@ -93,6 +93,11 @@ manifest:
     # NXP based overrides of Zephyr modules and additional
     # added modules
     #
+    - name: hal_nxp
+      revision: bee15c31e19ff1982583d9b750ef844d64320160
+      path: modules/hal/nxp
+      groups:
+        - hal
     - name: els_pkc
       repo-path: els_pkc
       revision: d907f8a6eadbd13156fd246f155271fd536c3bd1
