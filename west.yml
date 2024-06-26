@@ -107,7 +107,7 @@ manifest:
         - crypto
     - name: psa_crypto_driver
       repo-path: psa_crypto_driver
-      revision: fa2aad3c1c23fd65205d1f5f677332ac19c6470d
+      revision: 37cfcf749ad58a3ce06643943e29ec197e300e5a
       path: modules/crypto/psa_crypto_driver
       groups:
         - crypto
