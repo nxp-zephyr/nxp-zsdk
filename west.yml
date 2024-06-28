@@ -78,6 +78,7 @@ manifest:
           - uoscore-uedhoc
           - zcbor
           - zscilib
+          - mcuboot
 
     # For internal NXP development support
     - name: bifrost
@@ -118,7 +119,7 @@ manifest:
         - crypto
     - name: trusted-firmware-m
       repo-path: zephyr_tf-m
-      revision: add2ab500bc85829839cbcf3aed57e6efb0943a3
+      revision: b2d3f28ed20a1410cc8f6938a367c49986ee0397
       path: modules/tee/tf-m/trusted-firmware-m
       groups:
         - tee
