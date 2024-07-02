@@ -23,6 +23,8 @@ manifest:
   # "remotes" is a list of locations where git repositories are cloned
   # and fetched from.
   remotes:
+    - name: nxp
+      url-base: https://github.com/NXP
     - name: nxp-zsdk
       url-base: https://github.com/nxp-zephyr
     - name: zephyrproject
@@ -119,7 +121,7 @@ manifest:
         - crypto
     - name: trusted-firmware-m
       repo-path: zephyr_tf-m
-      revision: dc716bfff86dd90441e9eb75d70efce5b203b4e1
+      revision: 5539b0dede6564dc2dec936e9f4ab524724d3c02
       path: modules/tee/tf-m/trusted-firmware-m
       groups:
         - tee
@@ -147,7 +149,11 @@ manifest:
       repo-path: fw_bin
       revision: 8ce27436e72253486b26c10ea00cbdb6f77281c4
       path: modules/hal/nxp/zephyr/blobs/rw61x
-
+    - name: nxp_iot_agent
+      remote: nxp
+      repo-path: el2go-agent
+      revision: 4619fdffdd1355429fb34c738831482c13270929
+      path: modules/lib/nxp_iot_agent
 
     # Add any additional third-party repositories.
 
