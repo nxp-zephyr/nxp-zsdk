@@ -41,7 +41,7 @@ manifest:
 
     - name: zephyr
       repo-path: nxp-zephyr
-      revision: 497c65040d3a33f95ffe4902ab0c918890ed0c9c
+      revision: c20affd60866076bca79181d859f6ff54b6504b5
       import:
         #
         # ZSDK imports the contents of nxp-zephyr/west.yml at the above
@@ -119,13 +119,13 @@ manifest:
         - crypto
     - name: trusted-firmware-m
       repo-path: zephyr_tf-m
-      revision: b2d3f28ed20a1410cc8f6938a367c49986ee0397
+      revision: dc716bfff86dd90441e9eb75d70efce5b203b4e1
       path: modules/tee/tf-m/trusted-firmware-m
       groups:
         - tee
     - name: psa-arch-tests
       repo-path: zephyr_psa_arch_test
-      revision: 532df132525add95914389855a6f5f67dc4fd13b
+      revision: 32784fe0367394a6e70dfe1771e0301cb4ab76f3
       path: modules/tee/tf-m/psa-arch-tests
       groups:
         - tee
