@@ -43,7 +43,7 @@ manifest:
 
     - name: zephyr
       repo-path: nxp-zephyr
-      revision: fa6570746193a5a25b4efef0a45e66d610ddf0ba
+      revision: 3db8bf0f956883ef2a06ca902efc4f917d6897a9
       import:
         #
         # ZSDK imports the contents of nxp-zephyr/west.yml at the above
@@ -122,7 +122,7 @@ manifest:
         - crypto
     - name: trusted-firmware-m
       repo-path: zephyr_tf-m
-      revision: 2b7861532840893a0783147d556508920be4afbb
+      revision: 91f4cbacc4aa6d3363e69454abd2b1ded9bbc750
       path: modules/tee/tf-m/trusted-firmware-m
       groups:
         - tee
@@ -153,7 +153,7 @@ manifest:
     - name: nxp_iot_agent
       remote: nxp
       repo-path: el2go-agent
-      revision: 4619fdffdd1355429fb34c738831482c13270929
+      revision: 3d0e84d4ef0916ae114401634e816a6292068b8e
       path: modules/lib/nxp_iot_agent
 
     # Add any additional third-party repositories.
