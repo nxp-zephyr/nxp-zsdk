@@ -153,7 +153,7 @@ manifest:
     - name: nxp_iot_agent
       remote: nxp
       repo-path: el2go-agent
-      revision: ccf204261522285a411574166eae59188fd2ed22
+      revision: 2413e98465da6aeba086ca4786d962b81ee13c0e
       path: modules/lib/nxp_iot_agent
 
     # Add any additional third-party repositories.
