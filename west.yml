@@ -122,7 +122,7 @@ manifest:
         - crypto
     - name: trusted-firmware-m
       repo-path: zephyr_tf-m
-      revision: 91f4cbacc4aa6d3363e69454abd2b1ded9bbc750
+      revision: 4114afdc45068e7541b75fb1a1dabfef6d038afa
       path: modules/tee/tf-m/trusted-firmware-m
       groups:
         - tee
