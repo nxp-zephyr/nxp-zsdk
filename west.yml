@@ -87,10 +87,7 @@ manifest:
     # For internal NXP development support
     - name: bifrost
       repo-path: bifrost
-      #
-      # for now just grab tip of main
-      #
-      revision: main
+      revision: 7da8d6842acbd0fbdb513bf777c89cc4a3ac2bad
       groups:
         - bifrost
 
@@ -104,31 +101,36 @@ manifest:
       groups:
         - hal
     - name: els_pkc
+      remote: nxp
       repo-path: els_pkc
       revision: d907f8a6eadbd13156fd246f155271fd536c3bd1
       path: modules/crypto/els_pkc
       groups:
         - crypto
     - name: psa_crypto_driver
+      remote: nxp
       repo-path: psa_crypto_driver
       revision: 3a5e38931029164589ecf12cfe86c62cf53ed06d
       path: modules/crypto/psa_crypto_driver
       groups:
         - crypto
     - name: mbedtls
-      repo-path: zephyr_mbedtls
+      remote: nxp
+      repo-path: nxp_mbedtls
       revision: 3c15bfaeefde7d22bcf17c444a12fe82372c6293
       path: modules/crypto/mbedtls
       groups:
         - crypto
     - name: trusted-firmware-m
-      repo-path: zephyr_tf-m
+      remote: nxp
+      repo-path: nxp_tf-m
       revision: 4114afdc45068e7541b75fb1a1dabfef6d038afa
       path: modules/tee/tf-m/trusted-firmware-m
       groups:
         - tee
     - name: psa-arch-tests
-      repo-path: zephyr_psa_arch_test
+      remote: nxp
+      repo-path: nxp_psa_arch_test
       revision: 32784fe0367394a6e70dfe1771e0301cb4ab76f3
       path: modules/tee/tf-m/psa-arch-tests
       groups:
