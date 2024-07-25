@@ -124,7 +124,7 @@ manifest:
     - name: trusted-firmware-m
       remote: nxp
       repo-path: nxp_tf-m
-      revision: 4114afdc45068e7541b75fb1a1dabfef6d038afa
+      revision: a75470994553985fdc801cd01924cb05a47ec8b8
       path: modules/tee/tf-m/trusted-firmware-m
       groups:
         - tee
