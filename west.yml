@@ -110,7 +110,7 @@ manifest:
     - name: psa_crypto_driver
       remote: nxp
       repo-path: psa_crypto_driver
-      revision: 3a5e38931029164589ecf12cfe86c62cf53ed06d
+      revision: 25d785bf623eb019ccac8ba5c9e94f65d268c2c9
       path: modules/crypto/psa_crypto_driver
       groups:
         - crypto
