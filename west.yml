@@ -43,7 +43,7 @@ manifest:
 
     - name: zephyr
       repo-path: nxp-zephyr
-      revision: 6896ccb5c7a0a38ac1ef7101f70efdcefa8c64a9
+      revision: 1a1edcbb672b20298c786f7ef83f56d921261193
       import:
         #
         # ZSDK imports the contents of nxp-zephyr/west.yml at the above
@@ -153,7 +153,7 @@ manifest:
       path: modules/hal/nxp/mcux/middleware/wifi_nxp
     - name: fw_bin
       repo-path: fw_bin
-      revision: 941e5f2a46ac74774679e239ea03995a12138ff5
+      revision: 5badb8835df369d213b1fab33293bee887c04c5d
       path: modules/hal/nxp/zephyr/blobs/rw61x
     - name: nxp_iot_agent
       remote: nxp
