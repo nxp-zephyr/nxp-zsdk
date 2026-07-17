@@ -191,7 +191,7 @@ manifest:
     - name: nxp_iot_agent
       remote: nxp
       repo-path: el2go-agent
-      revision: 9f5005207126e84757831f7d86ef7f11da2a8b1f
+      revision: f2910dde33092a3c5934e79fba099c6135bb0dfe
       path: modules/lib/nxp_iot_agent
     - name: freemaster
       remote: nxp-mcuxpresso
