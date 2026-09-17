@@ -44,7 +44,7 @@ manifest:
   projects:
     - name: zephyr
       repo-path: nxp-zephyr
-      revision: e5a841432a6262089eabb237e6f0f2eb87f81091
+      revision: 306e3ef4fd3c9399fea551b80fd722feaa401b05
       import:
         #
         # ZSDK imports the contents of nxp-zephyr/west.yml at the above
