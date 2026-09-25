@@ -32,3 +32,6 @@ TF-M / mbedTLS / Crypto
 
 EdgeLock 2GO support
 ====================
+- Fixed a CMake build issue in the EL2GO agent caused by an unquoted
+  environment variable in zephyr/CMakeLists.txt, resulting in build
+  failures with Zephyr 4.4.
