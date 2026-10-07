@@ -29,6 +29,7 @@ OpenThread Support
 
 TF-M / mbedTLS / Crypto
 =======================
+Mbed TLS has been updated to the latest version available upstream.
 
 EdgeLock 2GO support
 ====================
