@@ -1,0 +1,34 @@
+﻿NXP Zephyr project v4.4.2.2 Release Notes
+=============================
+
+The nxp-zsdk provides a NXP Zephyr Downstream for NXP SOCs.
+
+Release Highlights
+==================
+
+Aligned with Zephyr Project v4.4-branch
+
+Zephyr Project sync to upstream tag: v4.4.2
+
+nxp-zephyr Change Log
+=====================
+
+Following Changes have been applied on top of the Zephyr v4.4.2 release:
+
+Base Enablement
+===============
+
+BLE support
+============
+
+Wi-Fi support
+=============
+
+OpenThread Support
+==================
+
+TF-M / mbedTLS / Crypto
+=======================
+
+EdgeLock 2GO support
+====================
